@@ -1,0 +1,4 @@
+{
+  "type": "patch",
+  "description": "Fix extract_claims dropping claims from gleaning rounds and adding a blank claim when the model returns only the completion delimiter."
+}
